@@ -1,0 +1,50 @@
+<div class="aurora-bg">
+
+  <!-- floating orbs -->
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+
+  @if (istrue) {
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="aurora-card">
+
+        <div class="avatar-wrapper">
+          <img [src]="image" class="avatar" />
+          <span class="pulse-ring"></span>
+        </div>
+
+        <h1 class="name-glow">
+          {{ userName.first }}
+        </h1>
+
+
+        <button class="neo-btn" (click)="btnclick()">
+          Continue
+          <span class="btn-glow"></span>
+        </button>
+
+      </div>
+    </div>
+  }
+  @else {
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="aurora-card">
+
+        <img
+          src="https://i.pinimg.com/originals/8d/97/68/8d9768e293ecabec20e31ab54ae51a9b.gif"
+          class="start-gif"
+        />
+
+        <h2 class="tap-text">Tap to Enter</h2>
+
+        <button class="neo-btn" (click)="btnclick()">
+          CLICK
+          <span class="btn-glow"></span>
+        </button>
+
+      </div>
+    </div>
+  }
+
+</div>
